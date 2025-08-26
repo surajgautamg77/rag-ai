@@ -66,7 +66,7 @@ class BotService:
             max_score = intent_scores[max_intent]
 
             return {
-                "intent": max_intent if max_score > 0.5 else None,
+                "intent": max_intent if max_score > 0.85 else None,
                 "intent_score": max_score,
                 "all_scores": intent_scores
             }
